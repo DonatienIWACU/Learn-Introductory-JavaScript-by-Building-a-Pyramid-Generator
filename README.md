@@ -1,2 +1,2 @@
 # Learn-Introductory-JavaScript-by-Building-a-Pyramid-Generator
-Built a Pyramid Generator using JavaScript, integrating HTML and CSS to create a dynamic tool that generates pyramid patterns based on user input.
+In this practice project, I learned fundamental programming concepts in JavaScript by coding my own Pyramid Generator. As a beginner, I practiced how to declare and assign variables, work with arrays and strings, use functions, loops, and if/else statements, add content to the HTML body, log output using console.log(), and write comments to explain my code.
